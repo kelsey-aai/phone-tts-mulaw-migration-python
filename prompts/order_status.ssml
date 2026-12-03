@@ -1,0 +1,1 @@
+<speak>Your order number is <say-as interpret-as="digits">481729</say-as>.<break time="500ms"/>The balance is <say-as interpret-as="currency">$1,248.50</say-as>.</speak>
