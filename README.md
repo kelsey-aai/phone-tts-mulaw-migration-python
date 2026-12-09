@@ -2,7 +2,7 @@
 
 Companion code for the AssemblyAI guide [Google Cloud TTS and Amazon Polly alternatives for AI phone agents](https://www.assemblyai.com/blog/google-cloud-tts-amazon-polly-alternatives-phone-agents).
 
-Everything here produces raw 8 kHz G.711 mu-law (or A-law with `--alaw`) with no WAV header, which is what a carrier media stream such as Twilio's expects. It uses AssemblyAI-TTS-1 (`assemblyai-tts-1`) with the docs' default English voice, `aai-kyla`.
+Everything here produces raw 8 kHz G.711 mu-law (or A-law with `--alaw`) with no WAV header, which is what a carrier media stream such as Twilio's expects. It uses AssemblyAI-TTS-1.1 (`assemblyai-tts-1-1`) with the docs' default English voice, `aai-kyla`.
 
 ## Quick start
 
